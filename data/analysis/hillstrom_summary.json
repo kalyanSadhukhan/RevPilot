@@ -1,0 +1,100 @@
+{
+  "row_count": 64000,
+  "treatment_group_sizes": {
+    "Womens E-Mail": 21387,
+    "Mens E-Mail": 21307,
+    "No E-Mail": 21306
+  },
+  "treatment_balance": {
+    "Womens E-Mail": 0.334171875,
+    "Mens E-Mail": 0.332921875,
+    "No E-Mail": 0.33290625
+  },
+  "visit_rate_by_treatment": {
+    "Mens E-Mail": 0.18275684047496127,
+    "No E-Mail": 0.10616727682343002,
+    "Womens E-Mail": 0.151400383410483
+  },
+  "conversion_rate_by_treatment": {
+    "Mens E-Mail": 0.01253109306800582,
+    "No E-Mail": 0.005726086548390125,
+    "Womens E-Mail": 0.008837144059475383
+  },
+  "spend_by_treatment": {
+    "Mens E-Mail": 1.4226165110057727,
+    "No E-Mail": 0.6527893551112363,
+    "Womens E-Mail": 1.0772015710478329
+  },
+  "zero_spend_proportion": {
+    "Mens E-Mail": 0.9874689069319942,
+    "No E-Mail": 0.9942739134516099,
+    "Womens E-Mail": 0.9911628559405247
+  },
+  "feature_types": {
+    "recency": "int64",
+    "history_segment": "str",
+    "history": "float64",
+    "mens": "int64",
+    "womens": "int64",
+    "zip_code": "str",
+    "newbie": "int64",
+    "channel": "str"
+  },
+  "categorical_cardinality": {
+    "history_segment": 7,
+    "zip_code": 3,
+    "channel": 3
+  },
+  "missingness": {
+    "recency": 0,
+    "history_segment": 0,
+    "history": 0,
+    "mens": 0,
+    "womens": 0,
+    "zip_code": 0,
+    "newbie": 0,
+    "channel": 0
+  },
+  "numerical_distributions": {
+    "recency": {
+      "count": 64000.0,
+      "mean": 5.763734375,
+      "std": 3.507591612050416,
+      "min": 1.0,
+      "25%": 2.0,
+      "50%": 6.0,
+      "75%": 9.0,
+      "max": 12.0
+    },
+    "history": {
+      "count": 64000.0,
+      "mean": 242.08565578124998,
+      "std": 256.15860829226364,
+      "min": 29.99,
+      "25%": 64.66,
+      "50%": 158.11,
+      "75%": 325.65749999999997,
+      "max": 3345.93
+    }
+  },
+  "htr_evidence_history_visit": {
+    "Mens E-Mail": {
+      "(29.988999999999997, 64.66]": 0.15300647548566143,
+      "(64.66, 158.11]": 0.15461771385314155,
+      "(158.11, 325.657]": 0.19781255892890817,
+      "(325.657, 3345.93]": 0.225964252116651
+    },
+    "No E-Mail": {
+      "(29.988999999999997, 64.66]": 0.0847072200113701,
+      "(64.66, 158.11]": 0.0838543582199338,
+      "(158.11, 325.657]": 0.11992409867172675,
+      "(325.657, 3345.93]": 0.1366284532982522
+    },
+    "Womens E-Mail": {
+      "(29.988999999999997, 64.66]": 0.12969924812030076,
+      "(64.66, 158.11]": 0.12980860337312866,
+      "(158.11, 325.657]": 0.15904902322152598,
+      "(325.657, 3345.93]": 0.18642803877703207
+    }
+  }
+}

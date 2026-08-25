@@ -1,0 +1,16 @@
+[project]
+name = "revpilot-simulator"
+version = "0.1.0"
+description = "RevPilot Synthetic Ground Truth Simulator"
+authors = [{name = "RevPilot"}]
+dependencies = [
+    "numpy",
+    "pandas",
+    "scipy",
+    "scikit-learn"
+]
+
+[project.optional-dependencies]
+dev = [
+    "pytest"
+]

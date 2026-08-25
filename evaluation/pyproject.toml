@@ -1,0 +1,17 @@
+[project]
+name = "revpilot-evaluation"
+version = "0.1.0"
+description = "RevPilot Evaluation Engine"
+authors = [{name = "RevPilot"}]
+dependencies = [
+    "numpy",
+    "pandas",
+    "scipy",
+    "scikit-learn",
+    "matplotlib"
+]
+
+[project.optional-dependencies]
+dev = [
+    "pytest"
+]

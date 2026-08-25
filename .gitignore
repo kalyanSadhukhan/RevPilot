@@ -1,0 +1,25 @@
+# Maven / Java
+backend/target/
+*.class
+*.jar
+*.war
+*.ear
+
+# Python
+venv/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.env
+
+# IDE and OS files
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+
+data/raw/

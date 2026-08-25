@@ -1,0 +1,22 @@
+{
+  "datasets": {
+    "hillstrom": {
+      "name": "Kevin Hillstrom MineThatData E-Mail Analytics Dataset",
+      "authoritative_source": "http://www.minethatdata.com/Kevin_Hillstrom_MineThatData_E-MailAnalytics_DataMiningChallenge_2008.03.20.csv",
+      "version": "2008.03.20",
+      "license": "Public (available for research/educational use)",
+      "acquisition_method": "direct download via curl",
+      "checksum_sha256": "0e5893329d8b93cefecc571777672028290ab69865718020c78c7284f291aece",
+      "status": "acquired"
+    },
+    "criteo_uplift": {
+      "name": "Criteo Uplift v2.1 Dataset",
+      "authoritative_source": "http://go.criteo.net/criteo-research-uplift-v2.1.csv.gz",
+      "version": "v2.1",
+      "license": "Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International",
+      "acquisition_method": "direct download via curl",
+      "checksum_sha256": "2716e1bf0fd157a93b5bf86924d9088419dfbac2022c6cd90030220634f616dc",
+      "status": "acquired"
+    }
+  }
+}
